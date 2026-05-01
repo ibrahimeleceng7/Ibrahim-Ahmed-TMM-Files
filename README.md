@@ -3,17 +3,6 @@
 ## Introduction
 This repository contains Python scripts used for the final-year project on TMM modelling of DFB and aperiodic grating structures.
 
-## Files
-- uniform_reflectivity.py: reflectivity–wavelength plot for the uniform DFB grating.
-- single_defect_reflectivity.py: reflectivity–wavelength plot for the single-defect DFB grating.
-- aperiodic_50_reflectivity.py: reflectivity–wavelength plot for the 50-period aperiodic DFB grating.
-- uniform_gain_frequency.py: gain–frequency contour plot for the uniform DFB grating.
-- single_defect_gain_frequency.py: gain–frequency contour plot for the single-defect DFB grating.
-- aperiodic_50_gain_frequency.py: gain–frequency contour plot for the 50-period aperiodic DFB grating.
-- aperiodic_177_reflectivity.py: reflectivity–frequency plot for the 177-period aperiodic DFB grating.
-- aperiodic_177_gain_frequency.py: gain–frequency contour plot for the 177-period aperiodic DFB grating.
-- aperiodic_177_kappa_frequency.py: coupling-strength–frequency contour plot for the 177-period aperiodic DFB grating.
-
 ## Requirements
 Python 3.x
 NumPy
